@@ -76,7 +76,6 @@
                 }
             }
 
-            // Initial UI update on page load (since class is already added in head)
             updateThemeUI();
 
             toggleButton.addEventListener('click', () => {
