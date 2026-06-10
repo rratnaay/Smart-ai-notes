@@ -23,7 +23,7 @@
             <aside class="hidden md:block w-64 bg-slate-800 text-white p-6 dark:bg-black" id="aside">
                 <div>
                     <h1 class="text-x font-bold mb-6">
-                        Smart Notes AI
+                        Smart Notes-AI
                     </h1>
 
                     <nav class="space-y-4">
